@@ -1,6 +1,6 @@
 import { NextResponse } from "next/server";
 
-const BackEndURL = process.env.NEXT_PUBLIC_BACKEND_URL;
+const BackEndURL = process.env.BACKEND_URL;
 
 export async function proxyFetch(path: string, init?: RequestInit) {
     try {

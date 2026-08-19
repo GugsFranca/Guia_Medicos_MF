@@ -105,10 +105,10 @@ export const ClinicasList: React.FC = () => {
             // Filtro por texto (busca em todos os campos)
             const matchText = search === "" ||
                 c.nome.toLowerCase().includes(search.toLowerCase()) ||
-                c.endereco.toLowerCase().includes(search.toLowerCase()) ||
-                c.municipio.toLowerCase().includes(search.toLowerCase()) ||
-                c.email.toLowerCase().includes(search.toLowerCase()) ||
-                c.telefone.toLowerCase().includes(search.toLowerCase()) ||
+                c.endereco?.toLowerCase()?.includes(search.toLowerCase()) ||
+                c.municipio?.toLowerCase()?.includes(search.toLowerCase()) ||
+                c.email?.toLowerCase()?.includes(search.toLowerCase()) ||
+                c.telefone?.toLowerCase()?.includes(search.toLowerCase()) ||
                 // Busca nos procedimentos também
                 (() => {
                     let encontrouProcedimento = false;
